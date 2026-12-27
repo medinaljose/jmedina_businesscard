@@ -1648,7 +1648,7 @@
       <button type="button" class="modal-close" id="modal-close" aria-label="Cerrar ventana">&times;</button>
 
       <div class="modal-gallery" id="modal-gallery">
-        <img id="modal-img" src="" alt="" />
+        <img id="modal-img" src="" alt="" decoding="async" />
         <button type="button" class="gallery-nav gallery-prev" id="gallery-prev" aria-label="Imagen anterior">&#8249;</button>
         <button type="button" class="gallery-nav gallery-next" id="gallery-next" aria-label="Siguiente imagen">&#8250;</button>
       </div>
@@ -2044,7 +2044,7 @@
           ],
           tags: ["TIA Portal V20", "Python", "Openness API"],
           images: [
-            { src: "img/SIMATIC ZERO TOUCH.jpg", caption: "Dashboard principal del pipeline Zero-Touch HMI Recovery" }
+            { src: "img/SIMATIC ZERO TOUCH.webp", caption: "Dashboard principal del pipeline Zero-Touch HMI Recovery" }
           ]
         },
         {
@@ -2061,7 +2061,7 @@
           ],
           tags: ["Python", "FastAPI", "OpenRouter"],
           images: [
-            { src: "img/Gestor LinkedIn.jpg", caption: "Interfaz de escritorio del Agente Gestor de LinkedIn" }
+            { src: "img/Gestor LinkedIn.webp", caption: "Interfaz de escritorio del Agente Gestor de LinkedIn" }
           ]
         },
         {
@@ -2077,8 +2077,8 @@
           ],
           tags: ["FastAPI", "SQLite", "Force-Graph 3D"],
           images: [
-            { src: "img/Boveda Conocimiento Dashboard.jpg", caption: "Dashboard Constelación 3D PKM v5.1.0" },
-            { src: "img/Boveda Conocimiento Init.jpg", caption: "Pantalla de inicio de Bóveda Grafo Estelar" }
+            { src: "img/Boveda Conocimiento Dashboard.webp", caption: "Dashboard Constelación 3D PKM v5.1.0" },
+            { src: "img/Boveda Conocimiento Init.webp", caption: "Pantalla de inicio de Bóveda Grafo Estelar" }
           ]
         },
         {
@@ -2093,8 +2093,8 @@
           ],
           tags: ["Python", "FastAPI", "SQLite"],
           images: [
-            { src: "img/Cyber Link Vault.jpg", caption: "Módulo 1: Gestión de chats y enlaces WA/TG" },
-            { src: "img/Cyber Link Vault II.jpg", caption: "Módulo 2: Documentos a Markdown con IA" }
+            { src: "img/Cyber Link Vault.webp", caption: "Módulo 1: Gestión de chats y enlaces WA/TG" },
+            { src: "img/Cyber Link Vault II.webp", caption: "Módulo 2: Documentos a Markdown con IA" }
           ]
         },
         {
@@ -2110,11 +2110,11 @@
           ],
           tags: ["Python", "MQL5", "Quant / HMM"],
           images: [
-            { src: "img/Signal Protocol Dashboard.jpg", caption: "Dashboard central Nyx Bento Neural Command" },
-            { src: "img/Signal Protocol Fundamental Eye.jpg", caption: "Módulo Fundamental Eye" },
-            { src: "img/Signal Protocol Signal Kronos.jpg", caption: "Módulo Signal Kronos" },
-            { src: "img/Signal Protocol probabilistico.jpg", caption: "Módulo Probabilístico" },
-            { src: "img/Signal Protocol cierre.jpg", caption: "Resumen de cierre de sesión" }
+            { src: "img/Signal Protocol Dashboard.webp", caption: "Dashboard central Nyx Bento Neural Command" },
+            { src: "img/Signal Protocol Fundamental Eye.webp", caption: "Módulo Fundamental Eye" },
+            { src: "img/Signal Protocol Signal Kronos.webp", caption: "Módulo Signal Kronos" },
+            { src: "img/Signal Protocol probabilistico.webp", caption: "Módulo Probabilístico" },
+            { src: "img/Signal Protocol cierre.webp", caption: "Resumen de cierre de sesión" }
           ]
         },
         {
@@ -2130,12 +2130,12 @@
           ],
           tags: ["AgTech", "Sentinel-1/2", "Three.js"],
           images: [
-            { src: "img/Agrosafe Dashboard.jpg", caption: "Vista general Venezuela y sectores piloto (5,000 ha)" },
-            { src: "img/Agrosafe Init.jpg", caption: "Pantalla de inicio AgroSafe // God's Eye" },
-            { src: "img/Agrosafe I.jpg", caption: "Sector piloto I: Cojedes – San Carlos" },
-            { src: "img/Agrosafe II.jpg", caption: "Sector piloto II: Barinas – Sabaneta" },
-            { src: "img/Agrosafe III.jpg", caption: "Sector piloto III: Guárico – Calabozo" },
-            { src: "img/Agrosafe IV.jpg", caption: "Sector piloto IV: Portuguesa – Turén–Acarigua" }
+            { src: "img/Agrosafe Dashboard.webp", caption: "Vista general Venezuela y sectores piloto (5,000 ha)" },
+            { src: "img/Agrosafe Init.webp", caption: "Pantalla de inicio AgroSafe // God's Eye" },
+            { src: "img/Agrosafe I.webp", caption: "Sector piloto I: Cojedes – San Carlos" },
+            { src: "img/Agrosafe II.webp", caption: "Sector piloto II: Barinas – Sabaneta" },
+            { src: "img/Agrosafe III.webp", caption: "Sector piloto III: Guárico – Calabozo" },
+            { src: "img/Agrosafe IV.webp", caption: "Sector piloto IV: Portuguesa – Turén–Acarigua" }
           ]
         },
         {
@@ -2151,7 +2151,7 @@
           ],
           tags: ["Three.js", "CAD 2D/3D", "Gestión"],
           images: [
-            { src: "img/Proyecto Educativo Nuevo Horizonte.jpg", caption: "Render 3D realista 1:1 de Colegio Horizonte 14" }
+            { src: "img/Proyecto Educativo Nuevo Horizonte.webp", caption: "Render 3D realista 1:1 de Colegio Horizonte 14" }
           ]
         }
       ];
@@ -2182,7 +2182,7 @@
           return `
             <article class="project-card reveal" data-status="${p.status}" data-id="${p.id}" tabindex="0" role="button" aria-label="Ver detalles de ${p.title}">
               <div class="project-cover">
-                <img src="${encodeURI(cover.src)}" alt="${cover.caption}" loading="lazy" onerror="this.onerror=null;this.src='${ph}';" />
+                <img src="${encodeURI(cover.src)}" alt="${cover.caption}" loading="lazy" decoding="async" onerror="if(!this.dataset.fallback){this.dataset.fallback='1';this.src='${encodeURI(cover.src.replace(/\.webp$/i, '.jpg'))}';}else{this.onerror=null;this.src='${ph}';}" />
                 <span class="status-badge ${st.cls}">${st.label}</span>
                 ${p.images.length > 1 ? `<span class="gallery-count">${p.images.length} capturas</span>` : ""}
               </div>
@@ -2233,7 +2233,17 @@
         const imgs = activeProject.images;
         const slide = imgs[activeSlide];
         const ph = makePlaceholder(activeProject.title, slide.caption);
-        modalImg.onerror = () => { modalImg.onerror = null; modalImg.src = ph; };
+        const fallbackJpg = encodeURI(slide.src.replace(/\.webp$/i, ".jpg"));
+        modalImg.dataset.fallback = "";
+        modalImg.onerror = () => {
+          if (!modalImg.dataset.fallback) {
+            modalImg.dataset.fallback = "1";
+            modalImg.src = fallbackJpg;
+          } else {
+            modalImg.onerror = null;
+            modalImg.src = ph;
+          }
+        };
         modalImg.src = encodeURI(slide.src);
         modalImg.alt = slide.caption;
         modalCaption.textContent = imgs.length > 1
